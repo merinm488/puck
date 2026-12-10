@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "paths": {
+      "@/core": ["./node_modules/@puckeditor/core"],
+      "@/core/types": ["./node_modules/@puckeditor/core"],
+      "@/core/lib": ["./src/demo-core.ts"],
+      "next/dynamic": ["./src/demo-dynamic.ts"],
+      "lucide-react/dynamicIconImports": ["./src/demo-icons.ts"],
+      "lucide-react": ["./node_modules/lucide-react"],
+      "classnames": ["./node_modules/classnames"],
+      "react": ["./node_modules/@types/react"],
+      "react/jsx-runtime": ["./node_modules/@types/react/jsx-runtime.d.ts"]
+    },
+    "types": [
+      "vite/client"
+    ]
+  },
+  "include": [
+    "src"
+  ]
+}

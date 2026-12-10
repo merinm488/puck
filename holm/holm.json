@@ -1,0 +1,22 @@
+{
+  "name": "puck-starter",
+  "title": "Visual Page Starter",
+  "description": "Edit, save drafts, and publish pages on Holm.",
+  "themeColor": "#4338ca",
+  "web": {
+    "spa": true
+  },
+  "connectedAgents": false,
+  "ds": {
+    "indexes": {
+      "pages": [
+        "path"
+      ]
+    },
+    "search": {
+      "exclude": [
+        "pages"
+      ]
+    }
+  }
+}
